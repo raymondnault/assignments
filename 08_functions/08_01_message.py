@@ -9,14 +9,11 @@ Chapter 8: Functions
 
 def greet_user(username):
     '''Simple greeting'''
-    print(f'Hello {username}! Welcome to the program.')
+    print(f'Hello {username}! Welcome to our program.')
 
 greet_user('Ray')
-
 
 def display_message():
     print('I am learning about the power of Python!')
 
 display_message()
-
-

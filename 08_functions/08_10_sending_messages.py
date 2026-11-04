@@ -11,7 +11,7 @@ def show_messages(messages):
     for message in messages:
         print(message)
 
-messages = ['Hello, world!', 'How are you?', 'Goodbye!']
+messages = ['Hello, world!', "What's up?", 'How are you?', 'Goodbye!']
 show_messages(messages)
 
 def send_messages(messages):

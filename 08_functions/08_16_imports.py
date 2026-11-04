@@ -10,16 +10,16 @@ Chapter 8: Functions
 import make_album
 from make_album import make_album
 
-print(make_album('J Cole', 'The Fall Off'))
-print(make_album('Kendrick Lamar', 'Mr. Morale & the Big Steppers'))
-print(make_album('Jay-Z', 'The Black Album'))
+make_album('J Cole', 'The Fall Off')
+make_album('Kendrick Lamar', 'Mr. Morale & the Big Steppers')
+make_album('Jay-Z', 'The Black Album')
 
 from make_album import make_album as ma
-print(ma('J Cole', 'The Fall Off'))
-print(ma('Kendrick Lamar', 'Mr. Morale & the Big Steppers'))
-print(ma('Jay-Z', 'The Black Album'))
+ma('J Cole', 'The Fall Off')
+ma('Kendrick Lamar', 'Mr. Morale & the Big Steppers')
+ma('Jay-Z', 'The Black Album')
 
 from make_album import *
-print(make_album(*('J Cole', 'The Fall Off')))
-print(make_album(*('Kendrick Lamar', 'Mr. Morale & the Big Steppers')))
-print(make_album(*('Jay-Z', 'The Black Album')))
+make_album(*('J Cole', 'The Fall Off'))
+make_album(*('Kendrick Lamar', 'Mr. Morale & the Big Steppers'))
+make_album(*('Jay-Z', 'The Black Album'))
