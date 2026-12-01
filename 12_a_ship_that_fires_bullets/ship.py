@@ -9,11 +9,11 @@ class Ship:
         self.screen_rect = self.screen.get_rect()
 
         # load ship image and get its rect
-        self.image = pygame.image.load("assignments/code_jam/images/alien_invader.png")
+        self.image = pygame.image.load("assignments/12_a_ship_that_fires_bullets/images/ship.png")
         self.rect = self.image.get_rect()
 
         # start each new ship at bottom center of screen
-        self.rect.midbottom = self.screen_rect.center
+        self.rect.midbottom = self.screen_rect.midbottom
         # movvement flag; start with ship thats not moving
         self.moving_right = False
         self.moving_left = False
